@@ -1,0 +1,15 @@
+[package]
+name = "VoteChainSimpleDAOvoting"
+version = "1.0.0"
+authors = []
+
+[addresses]
+VoteChain = "0x2f6d6f9e841f06be35bb849556a0dd0022eca6209783a85b70a48a1e56d344c8"
+[dev-addresses]
+
+[dependencies.AptosFramework]
+git = "https://github.com/aptos-labs/aptos-framework.git"
+rev = "mainnet"
+subdir = "aptos-framework"
+
+[dev-dependencies]
